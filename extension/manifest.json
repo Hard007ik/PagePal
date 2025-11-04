@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "My AI Extension",
+  "version": "1.0",
+  "description": "Open an assistant in side panel.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "tabs",
+    "sidePanel",
+    "windows"
+  ],
+  "side_panel": {
+    "default_path": "sidebar.html"
+  },
+  "action": {
+    "default_title": "Open Assistant"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; connect-src 'self' http://127.0.0.1:8000;"
+  },
+  "host_permissions": [
+    "<all_urls>"
+  ]
+}
+

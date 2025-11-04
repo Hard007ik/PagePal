@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant</title>
+    <link rel="stylesheet" href="sidebar.css">
+</head>
+<body>
+    <div class="container">
+        <h3>My AI Assistant</h3>
+        
+        <!-- This area will show the page context status -->
+        <div class="context-box" id="context-display">
+            Loading page context...
+        </div>
+
+        <!-- This area will show the conversation -->
+        <div class="chat-history-wrapper">
+            <div id="chat-history-window" class="chat-history">
+                <!-- Messages will be added here by sidebar.js -->
+            </div>
+        </div>
+        
+        <!-- This is the form to ask a question -->
+        <form id="ask-form">
+            <textarea id="question-input" rows="3" placeholder="Ask a question about the page..."></textarea>
+            <button typeF="submit">Ask</button>
+        </form>
+    </div>
+    
+    <!-- IMPORTANT: Load the script at the end -->
+    <script src="sidebar.js"></script>
+</body>
+</html>
+
