@@ -20,6 +20,7 @@ It uses **Gemini** for LLM-based reasoning and **Tavily** for intelligent web se
 ```bash
 git clone https://github.com/your-username/PagePal.git
 cd PagePal
+cd backend
 ```
 
 ### 2️⃣ Install Dependencies
@@ -74,14 +75,10 @@ http://127.0.0.1:8000
 
 ---
 
-## 🎥 Example (How to Paste a Video in README)
-
-To embed a demonstration video or screen recording in your README:
-
 ```markdown
 ### 🎬 Demo Video
 
-https://github.com/your-username/PagePal/video.mp4
+[https://github.com/your-username/PagePal/video.mp4](https://github.com/Hard007ik/PagePal/blob/main/video.mp4)
 ```
 
 ---
